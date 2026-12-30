@@ -1,0 +1,7 @@
+data/
+data_raw/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
